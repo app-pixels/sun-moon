@@ -1,0 +1,18 @@
+# Sun & Moon — copy to SD card as /setup/setup.txt
+BRIGHTNESS = 200
+TIMEOUT    = 300
+# USB_SCREEN = on   # off = no USB-drive screen; app keeps running while plugged
+#                   # in (SD still mounts as a stick) — handy for screenshots
+
+# Location (decimal degrees; default: Vienna)
+LATITUDE   = 48.21
+LONGITUDE  = 16.37
+
+# WiFi — only needed once per boot for NTP time
+SSID       = your-wifi
+PASSWORD   = your-password
+# SSID2 = ...
+# PASSWORD2 = ...
+
+# POSIX timezone (default: Central Europe with DST)
+TIMEZONE   = CET-1CEST,M3.5.0,M10.5.0/3
