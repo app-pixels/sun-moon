@@ -670,7 +670,7 @@ static void draw() {
 }
 
 // ── Entry points ─────────────────────────────────────────────────────────────
-void app_sunmoon_setup(Arduino_SH8601 *gfx) {
+void app_sunmoon_setup(Arduino_OLED *gfx) {
     (void)gfx;
     canvas = g_canvas;
     canvas->fillScreen(0x0000);   // clear framebuffer before any flush
